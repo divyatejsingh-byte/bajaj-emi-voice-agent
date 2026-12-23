@@ -1,14 +1,16 @@
 # Voice call results, 23 December 2026
 
-Five real voice calls, read from Bolna Call History.
+Seven real voice calls, read from Bolna Call History.
 
 | Call | Time (IST) | Length | How | Settings |
 |---|---|---|---|---|
 | 1 | 12:17 PM | 2 min 44 s | Phone | Old: Deepgram for English, shorter waits, speed 1.0 |
-| 2 | 12:29 PM | 1 min 44 s | Web call | Current: Bolna Syl, longer waits, speed 0.9 |
+| 2 | 12:29 PM | 1 min 44 s | Web call | Current: Bolna Syl, longer waits, speed 0.9 (0.97 since about 1:25 PM, after call 7) |
 | 3 | 12:31 PM | 31 s | Web call | Current |
 | 4 | 12:34 PM | 1 min 33 s | Web call | Current |
 | 5 | 12:36 PM | 1 min 21 s | Web call | Current |
+| 6 | 12:44 PM | 19 s | Web call | Current |
+| 7 | 1:19 PM | 1 min 2 s | Web call | Current |
 
 Bolna does not show whether web calls came from the public call page or from its own dashboard. A screen recording shows call 5 was made on the call page.
 
@@ -71,6 +73,16 @@ Measured the same way as calls 2 and 3.
 | Full answer after `verify_loan` | 4.1 and 4.5 s |
 | Full answer after `record_promise_to_pay` | 4.2 s in both calls |
 
+## Calls 6 and 7, in Hindi
+
+**Call 7 failed at the date of birth.** The caller spoke Hindi and said the date in English. No tool was called, and the caller hung up.
+
+- **Cause:** speech recognition. In Hindi mode, Bolna Syl turned "15 July 1990" into "पंद्रह july नॉर्टन नॉर्टन", then into "पंद्रह july" with no year. The day and month came through. A second transcript in the same log, used for language detection, read "15 July 1990" both times.
+- **Change, about 1:25 PM:** a prompt line tells her to accept English or mixed dates, stay in Hindi, and ask only for the year, digit by digit, if it is unclear. It has not been tested. It helps her recover, but does not stop the mishearing.
+- **Account ID:** right on the second try, after she asked for one digit at a time.
+
+**Call 6 ended politely, in the wrong language.** The caller said in Hindi that they did not want to talk and not to call. She stopped at once with no pressure, but answered in English. This is not fixed.
+
 ## Call 1, on the old settings
 
 | Row | Voice result | Evidence |
@@ -111,4 +123,6 @@ Measured in Bolna's execution log, from the caller's words being transcribed to 
 
 The longer waits should add roughly 0.5 to 0.7 s to each English reply. That is an estimate, not a measurement.
 
-English moved to Bolna Syl at about 12:29 PM because of the misheard words above. Calls 2 to 5 used all of these settings.
+English moved to Bolna Syl at about 12:29 PM because of the misheard words above. Calls 2 to 7 used all of these settings.
+
+At about 1:25 PM, after call 7, voice speed went from 0.9 to 0.97 in both languages, because 0.9 sounded too slow. No call has been made at 0.97.
