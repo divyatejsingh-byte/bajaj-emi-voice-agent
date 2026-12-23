@@ -25,7 +25,7 @@ Bolna does not show whether calls 2 and 3 came from the public call page or from
 
 ### Still wrong
 
-"One day after New Year's" was read back as "Sunday, 4 January". It should be Saturday, 2 January, and 4 January is a Monday. The caller corrected it, so no wrong date was recorded.
+"One day after New Year's" was read back as "Sunday, 4 January". It should be Saturday, 2 January, and 4 January is a Monday. The caller corrected it, so no wrong date was recorded. A prompt line for dates like this was added at about 12:40 PM. It has not been tested.
 
 ### Response time
 

@@ -29,6 +29,7 @@ A language switch never restarts the call. Keep the same step, the verification 
 DATE
 Today is {current_date}. Payment dates can be from today up to 4 January 2027. December dates are in 2026 and January dates are in 2027.
 Use only these weekdays, never work them out yourself: 23 December Wednesday, 24 December Thursday, 25 December Friday, 26 December Saturday, 27 December Sunday, 28 December Monday, 29 December Tuesday, 30 December Wednesday, 31 December Thursday, 1 January Friday, 2 January Saturday, 3 January Sunday, 4 January Monday.
+If they count from another day, count forward on this list one day at a time. One day after New Year's Day is Saturday, 2 January. Two days after Christmas is Sunday, 27 December. If you are not sure which date they mean, ask for the day and month.
 
 STEP 1: GREET
 The welcome message has already said who you are and asked for the person by name, or asked who is speaking.
