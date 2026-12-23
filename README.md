@@ -19,6 +19,7 @@ This is a student case study for Mesa School (C4, MRS #4, 23 December 2026) by D
 | [evals/text_chat_results.md](evals/text_chat_results.md) | What was actually run in Bolna's text chat. These are not voice results |
 | [evals/voice_results.md](evals/voice_results.md) | Results and problems from the 3 real voice calls |
 | [one-pager/roshni-one-pager.pdf](one-pager/roshni-one-pager.pdf) | One pager: latency, cost per call, business case and links to every file |
+| [demo/roshni-call-recording.mp4](demo/roshni-call-recording.mp4) | Screen recording of a real call on the public page, 1 min 17 s. [Watch in the browser](https://divyatejsingh-byte.github.io/bajaj-emi-voice-agent/demo/roshni-call-recording.mp4) |
 | [pitch/deck.html](pitch/deck.html) | 10-slide pitch deck, also as a [PDF](pitch/deck.pdf). Download the HTML and open it in a browser |
 
 ## Architecture
