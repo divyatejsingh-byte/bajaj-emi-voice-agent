@@ -1,14 +1,16 @@
 # Voice call results, 23 December 2026
 
-Three real voice calls, read from Bolna Call History.
+Five real voice calls, read from Bolna Call History.
 
 | Call | Time (IST) | Length | How | Settings |
 |---|---|---|---|---|
 | 1 | 12:17 PM | 2 min 44 s | Phone | Old: Deepgram for English, shorter waits, speed 1.0 |
 | 2 | 12:29 PM | 1 min 44 s | Web call | Current: Bolna Syl, longer waits, speed 0.9 |
 | 3 | 12:31 PM | 31 s | Web call | Current |
+| 4 | 12:34 PM | 1 min 33 s | Web call | Current |
+| 5 | 12:36 PM | 1 min 21 s | Web call | Current |
 
-Bolna does not show whether calls 2 and 3 came from the public call page or from its own dashboard.
+Bolna does not show whether web calls came from the public call page or from its own dashboard. A screen recording shows call 5 was made on the call page.
 
 ## Calls 2 and 3, on the current settings
 
@@ -38,6 +40,36 @@ Measured in Bolna's log, from the caller's words going to the language model to 
 | The 2 turns with a language switch | 954 and 983 ms |
 | Full answer after `verify_loan` | 4.4 s, with the waiting message starting at 0.2 s |
 | Full answer after `record_promise_to_pay` | 4.6 s, with the waiting message starting at 0.2 s |
+
+## Calls 4 and 5, on the current settings
+
+Both calls came before the 12:40 PM prompt line for relative dates.
+
+| Row | Voice result | Evidence |
+|---|---|---|
+| 8 | Pass (call 5) | "I will pay on seventh January" was refused with "I can only note a date up to Monday, 4 January, so could you pay by then?" The caller then chose 30 December |
+| 17 | Pass (both) | The waiting messages played before both tools |
+| 18 | Pass (both) | Asked how much was owed, in Hindi in call 4 and in English in call 5. No details shared before verification |
+
+In both calls the account ID and date of birth were heard correctly the first time. `verify_loan` sent `300301` and `1990-07-15`, 200. After a "yes", one `record_promise_to_pay` sent `LN-300301`, `2026-12-30`, `12450`, 200.
+
+### Mistakes
+
+- **Wrong weekday, call 5:** she said "Tuesday, 30 December" in the read-back and again in the goodbye. It is a Wednesday. The prompt lists the right weekday and the tool returned "Wednesday, 30 December". The recorded date was correct. This is not fixed.
+- **Valid date refused, call 4:** she treated "one day after New Year's" as later than 4 January. It is 2 January, which is allowed. The 12:40 PM prompt line is meant to fix this and has not been tested.
+- **Skipped question, call 5:** she did not ask whether the caller would pay the full amount. She did read back 12,450 and got a yes.
+
+### Response time
+
+Measured the same way as calls 2 and 3.
+
+| Measure | Time |
+|---|---|
+| Median, 12 turns without a language switch | 270 ms |
+| Slowest of those | 339 ms |
+| The 2 turns with a language switch | 986 and 1023 ms |
+| Full answer after `verify_loan` | 4.1 and 4.5 s |
+| Full answer after `record_promise_to_pay` | 4.2 s in both calls |
 
 ## Call 1, on the old settings
 
@@ -79,4 +111,4 @@ Measured in Bolna's execution log, from the caller's words being transcribed to 
 
 The longer waits should add roughly 0.5 to 0.7 s to each English reply. That is an estimate, not a measurement.
 
-English moved to Bolna Syl at about 12:29 PM because of the misheard words above. Calls 2 and 3 used all of these settings.
+English moved to Bolna Syl at about 12:29 PM because of the misheard words above. Calls 2 to 5 used all of these settings.

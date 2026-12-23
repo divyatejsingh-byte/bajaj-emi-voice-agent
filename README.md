@@ -17,7 +17,7 @@ This is a student case study for Mesa School (C4, MRS #4, 23 December 2026) by D
 | [tools/send_payment_link.json](tools/send_payment_link.json) | Tool 3: create a payment link |
 | [evals/eval_set.md](evals/eval_set.md) | 35 cases: 17 case-study tests, 8 guardrail checks and 10 India-specific stress tests |
 | [evals/text_chat_results.md](evals/text_chat_results.md) | What was actually run in Bolna's text chat. These are not voice results |
-| [evals/voice_results.md](evals/voice_results.md) | Results and problems from the 3 real voice calls |
+| [evals/voice_results.md](evals/voice_results.md) | Results and problems from the 5 real voice calls |
 | [one-pager/roshni-one-pager.pdf](one-pager/roshni-one-pager.pdf) | One pager: latency, cost per call, business case and links to every file |
 | [demo/roshni-call-recording.mp4](demo/roshni-call-recording.mp4) | Screen recording of a real call on the public page, 1 min 17 s. [Watch in the browser](https://divyatejsingh-byte.github.io/bajaj-emi-voice-agent/demo/roshni-call-recording.mp4) |
 | [pitch/deck.html](pitch/deck.html) | 10-slide pitch deck, also as a [PDF](pitch/deck.pdf). Download the HTML and open it in a browser |
@@ -77,4 +77,4 @@ In the sandbox, escalations announce the exact transfer reason and end the call 
 - Both languages share one prompt.
 - "Hangup using a prompt" is on, so the call ends after a goodbye or a handover line.
 - The tools' waiting messages are in English only. `verify_loan` says "check your details" instead of the case study's "check your loan", because it plays before the person is verified.
-- Voice settings: speech recognition by Bolna Syl, end-of-turn silence 700 ms in both languages, linear delay 500 ms, 3 words to interrupt, voice speed 0.9 in both languages. These were set after the first voice call, which used Deepgram nova-3 for English. Two later web calls used them, see [evals/voice_results.md](evals/voice_results.md).
+- Voice settings: speech recognition by Bolna Syl, end-of-turn silence 700 ms in both languages, linear delay 500 ms, 3 words to interrupt, voice speed 0.9 in both languages. These were set after the first voice call, which used Deepgram nova-3 for English. Four later web calls used them, see [evals/voice_results.md](evals/voice_results.md).
