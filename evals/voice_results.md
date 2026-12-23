@@ -33,10 +33,13 @@ Measured in Bolna's execution log, from the caller's words being transcribed to 
 
 | Setting | Before | After |
 |---|---|---|
-| Endpointing, English (Deepgram) | 200 ms | 700 ms |
+| English speech recognition | Deepgram nova-3 | Bolna Syl |
+| End of turn wait, English | 200 ms (Deepgram endpointing) | 700 ms (Syl end of turn silence) |
 | End of turn silence, Hindi (Bolna Syl) | 500 ms | 700 ms |
 | Linear delay | 300 ms | 500 ms |
 | Words needed to interrupt | 2 | 3 |
 | Voice speed, English and Hindi | 1.0 | 0.9 |
 
 The longer waits should add roughly 0.5 to 0.7 s to each English reply. That is an estimate, not a measurement.
+
+English moved to Bolna Syl at about 12:29 PM because of the misheard words above. None of these settings has been tested on a call yet.

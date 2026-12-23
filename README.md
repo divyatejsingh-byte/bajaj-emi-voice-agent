@@ -75,4 +75,4 @@ In the sandbox, escalations announce the exact transfer reason and end the call 
 - Both languages share one prompt.
 - "Hangup using a prompt" is on, so the call ends after a goodbye or a handover line.
 - The tools' waiting messages are in English only. `verify_loan` says "check your details" instead of the case study's "check your loan", because it plays before the person is verified.
-- Voice settings: endpointing 700 ms, linear delay 500 ms, 3 words to interrupt, voice speed 0.9 in both languages, Hindi end-of-turn silence 700 ms. These were set after the only voice call and have not been retested.
+- Voice settings: speech recognition by Bolna Syl, end-of-turn silence 700 ms in both languages, linear delay 500 ms, 3 words to interrupt, voice speed 0.9 in both languages. These were set after the only voice call, which used Deepgram nova-3 for English, and have not been retested.
