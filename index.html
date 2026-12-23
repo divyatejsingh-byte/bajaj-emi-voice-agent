@@ -32,7 +32,19 @@ footer{margin-top:28px;font-size:15px}
 <section class="card" id="call">
 <h2>Start a call</h2>
 <!-- BOLNA-WIDGET -->
-<p>The call button is being set up. Please check back shortly.</p>
+<ol>
+<li>Click the call button below and allow your microphone. Headphones help.</li>
+<li>Roshni speaks first and asks who you are. Say you are <b>Sanjay Kulkarni</b>.</li>
+<li>When she asks, give the account ID <b>300301</b> and date of birth <b>15 July 1990</b>.</li>
+</ol>
+<p style="margin:10px 0 18px">Calls end after 3 minutes. There is a limit of 15 calls a day.</p>
+<bolna-widget
+  agent-id="4f177ee2-b323-4446-a111-a9cda05d230b"
+  public-key="pk_0d44bb5162dce57fb8f258fba4dc137b"
+  variant="card"
+  heading="Talk to Roshni"
+  subheading="English or Hindi">
+</bolna-widget>
 <!-- /BOLNA-WIDGET -->
 </section>
 
@@ -61,5 +73,6 @@ footer{margin-top:28px;font-size:15px}
 
 <footer><p><a href="https://github.com/divyatejsingh-byte/bajaj-emi-voice-agent">Code, prompt and test results</a> · <a href="pitch/deck.pdf">Pitch deck</a></p></footer>
 </main>
+<script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.1.0/dist/bolna-widget.min.js" async></script>
 </body>
 </html>
