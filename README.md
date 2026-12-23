@@ -4,6 +4,8 @@ Roshni is an outbound voice agent built on Bolna. She verifies the customer, tel
 
 This is a student case study for Mesa School (C4, MRS #4, 23 December 2026) by Divyatej Singh. It uses a mock API and mock data, and is not affiliated with or endorsed by Bajaj Finance.
 
+**[Call Roshni in your browser](https://divyatejsingh-byte.github.io/bajaj-emi-voice-agent/)**. Say you are Sanjay Kulkarni, account 300301, born 15 July 1990. Calls end after 3 minutes, with a limit of 15 a day.
+
 ## Start here
 
 | File | Contents |
