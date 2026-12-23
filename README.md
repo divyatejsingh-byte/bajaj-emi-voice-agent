@@ -18,6 +18,7 @@ This is a student case study for Mesa School (C4, MRS #4, 23 December 2026) by D
 | [evals/eval_set.md](evals/eval_set.md) | 35 cases: 17 case-study tests, 8 guardrail checks and 10 India-specific stress tests |
 | [evals/text_chat_results.md](evals/text_chat_results.md) | What was actually run in Bolna's text chat. These are not voice results |
 | [evals/voice_results.md](evals/voice_results.md) | Results and problems from the 3 real voice calls |
+| [one-pager/roshni-one-pager.pdf](one-pager/roshni-one-pager.pdf) | One pager: latency, cost per call, business case and links to every file |
 | [pitch/deck.html](pitch/deck.html) | 10-slide pitch deck, also as a [PDF](pitch/deck.pdf). Download the HTML and open it in a browser |
 
 ## Architecture
