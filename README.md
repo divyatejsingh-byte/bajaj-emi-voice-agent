@@ -15,7 +15,7 @@ This is a student case study for Mesa School (C4, MRS #4, 23 December 2026) by D
 | [tools/send_payment_link.json](tools/send_payment_link.json) | Tool 3: create a payment link |
 | [evals/eval_set.md](evals/eval_set.md) | 35 cases: 17 case-study tests, 8 guardrail checks and 10 India-specific stress tests |
 | [evals/text_chat_results.md](evals/text_chat_results.md) | What was actually run in Bolna's text chat. These are not voice results |
-| [pitch/deck.html](pitch/deck.html) | 10-slide pitch deck. Download it and open it in a browser |
+| [pitch/deck.html](pitch/deck.html) | 10-slide pitch deck, also as a [PDF](pitch/deck.pdf). Download the HTML and open it in a browser |
 
 ## Architecture
 
