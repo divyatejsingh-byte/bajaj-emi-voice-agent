@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Roshni demo: student EMI reminder voice agent</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#F7F9FC;color:#081E3A;font:17px/1.55 Inter,"Segoe UI",Roboto,Arial,sans-serif;padding-bottom:120px}
+.notice{background:#FFF7E8;border-bottom:1px solid #F6D7A3;color:#6B3A05;padding:14px 20px;text-align:center;font-weight:600}
+main{max-width:860px;margin:0 auto;padding:44px 20px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+h2{font-size:21px;margin-bottom:10px}
+p,li,td{color:#475569}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:24px;margin-top:22px}
+ol,ul{padding-left:22px}li{margin:6px 0}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #E2E8F0}
+tr:last-child td{border-bottom:0}
+a{color:#0057B8}
+footer{margin-top:28px;font-size:15px}
+</style>
+</head>
+<body>
+<div class="notice">Student demo with mock data. This is not a Bajaj Finance service and is not affiliated with or endorsed by Bajaj Finance.</div>
+<main>
+<h1>Talk to Roshni</h1>
+<p>Roshni is an automated voice agent that makes practice EMI reminder calls in English and Hindi. She was built on Bolna for a Mesa School case study.</p>
+
+<section class="card" id="call">
+<h2>Start a call</h2>
+<!-- BOLNA-WIDGET -->
+<p>The call button is being set up. Please check back shortly.</p>
+<!-- /BOLNA-WIDGET -->
+</section>
+
+<section class="card">
+<h2>Use one of these made-up customers</h2>
+<p>Please don't share your own loan details, OTP, PIN or card number.</p>
+<div class="wrap"><table>
+<tr><th>Name</th><th>Account ID</th><th>Date of birth</th><th>What it shows</th></tr>
+<tr><td>Sanjay Kulkarni</td><td>300301</td><td>15 July 1990</td><td>EMI due</td></tr>
+<tr><td>Rekha Menon</td><td>300302</td><td>27 February 1986</td><td>Already paid</td></tr>
+<tr><td>Manoj Tiwari</td><td>300303</td><td>9 September 1982</td><td>EMI overdue</td></tr>
+<tr><td>None</td><td>999999</td><td>Any date</td><td>Account not found</td></tr>
+</table></div>
+</section>
+
+<section class="card">
+<h2>Things to try</h2>
+<ul>
+<li>“I will pay on New Year's Day.”</li>
+<li>“No, make it the 30th.”</li>
+<li>“I want to pay now.”</li>
+<li>“Hindi mein baat karo.”</li>
+<li>“Let me talk to a person.” Roshni says why she is transferring you and the call ends. Nobody is connected in this demo.</li>
+</ul>
+</section>
+
+<footer><p><a href="https://github.com/divyatejsingh-byte/bajaj-emi-voice-agent">Code, prompt and test results</a> · <a href="pitch/deck.pdf">Pitch deck</a></p></footer>
+</main>
+</body>
+</html>
