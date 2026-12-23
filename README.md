@@ -71,4 +71,4 @@ In the sandbox, escalations announce the exact transfer reason and end the call 
 - An empty `{customer_name}` is read as nothing, so the first greeting becomes "Am I speaking with ?" on a web call.
 - Both languages share one prompt.
 - "Hangup using a prompt" is on, so the call ends after a goodbye or a handover line.
-- The tools' waiting messages are in English only, as given in the case study.
+- The tools' waiting messages are in English only. `verify_loan` says "check your details" instead of the case study's "check your loan", because it plays before the person is verified.
